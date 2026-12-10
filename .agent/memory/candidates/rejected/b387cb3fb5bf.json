@@ -1,0 +1,44 @@
+{
+  "id": "b387cb3fb5bf",
+  "key": "pattern_ultrathink_wrong-path_downloads_b387cb",
+  "name": "pattern_ultrathink_wrong-path_downloads_b387cb",
+  "claim": "FAILURE in path-hygiene: Use <workspace-root> as canonical",
+  "conditions": [
+    "downloads",
+    "failure",
+    "lab",
+    "repeated",
+    "skills",
+    "ultrathink",
+    "users",
+    "writes",
+    "wrong-path"
+  ],
+  "evidence_ids": [
+    "2026-06-22T20:32:04.559240",
+    "2026-06-22T20:35:50.176725"
+  ],
+  "cluster_size": 2,
+  "canonical_salience": 11.2,
+  "staged_at": "2026-06-22T12:49:38.216193+00:00",
+  "status": "rejected",
+  "decisions": [
+    {
+      "ts": "2026-06-22T12:49:38.216193+00:00",
+      "action": "staged",
+      "reviewer": "auto_dream"
+    },
+    {
+      "ts": "2026-06-24T09:19:05.352579+00:00",
+      "action": "rejected",
+      "reviewer": "cursor-dream-review",
+      "notes": "Subset duplicate of c094d281f841; same path-hygiene failure with absolute Windows path. Reject to avoid re-introducing doxxing paths into lessons.",
+      "evidence_snapshot": [
+        "2026-06-22T20:32:04.559240",
+        "2026-06-22T20:35:50.176725"
+      ],
+      "lessons_sha": "5eb123ea3443"
+    }
+  ],
+  "rejection_count": 1
+}

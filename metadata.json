@@ -1,0 +1,8 @@
+{
+  "name": "Perpetua Tools - Agent Infrastructure & Memory Dashboard",
+  "description": "Agent infrastructure dashboard and memory management studio for Perpetua-Tools and OramaSys multi-agent orchestration, candidate review, memory recall, and skill governance.",
+  "requestFramePermissions": [],
+  "capabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
